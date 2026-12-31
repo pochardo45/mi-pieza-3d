@@ -1,0 +1,1 @@
+if(typeof THREE==="undefined"){document.body.insertAdjacentHTML("beforeend",'<div style="position:fixed;inset:20%;z-index:9999;background:#24272d;color:white;padding:24px;font:18px system-ui;border-radius:12px">No se pudo descargar Three.js. Abrí el juego con conexión a Internet y recargá la página.</div>');}
